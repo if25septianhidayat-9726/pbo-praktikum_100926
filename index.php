@@ -1,27 +1,25 @@
 <?php
 
-require('./PropertyConstant.php');
+require_once ('./PropertyConstant.php');
 
 use Pbo\Marketplace\Produk;
 
-
-//object
 $produk = new Produk();
 
-$produk->setkode('P00001')->setnama('Laptop')->setharga('10000000')->setstok(5);
+$produk->setKode('P0001')->setNama('Laptop')->setHarga('10000000')->setStok(5);
 
 
-//hasil
-echo "produk: ". $produk->getnama();
-echo "<br>";
 
-echo "harga: ". $produk->getharga();
-echo "<br>";
+echo "Produk: " . $produk->getNama();
+echo "<br/>";
 
-echo "stok: ". $produk->getstok();
-echo "<br>";
+echo "Harga: " . $produk->getHarga();
+echo "<br/>";
 
-echo "pajak: ". $produk->pajak(). "%";
-echo "<br>";
+echo "Stok: " . $produk->getStok();
+echo "<br/>";
 
-echo "total harga setelah pajak: ". $produk->total();
+echo "Pajak: " . $produk->getStok() . "%";
+echo "<br/>";
+
+echo "Total harga setelah pajak: Rp." . $produk->total();
